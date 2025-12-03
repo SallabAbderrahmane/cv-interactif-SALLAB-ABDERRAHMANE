@@ -1,0 +1,25 @@
+header{
+    background:#d60a6a;
+    color:white;
+    padding:60px 20px;
+    text-align:center}
+.profile-img{
+ width:150px;
+ height:150px;
+ border-radius:50%;
+ object-fit:cover;
+ border:4px solid #0c62d2;
+ margin-bottom:15px;
+}
+.section-title{
+ font-size:1.5rem;
+ font-weight:600;
+ border-bottom:2px solid #ec7311;
+ display:inline-block;
+ margin-bottom:20px}
+.project-card{
+    transition:.3s
+}
+.project-card:hover{
+    transform:scale(1.03)
+}
